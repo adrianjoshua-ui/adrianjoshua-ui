@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+My name is Adrian Joshua Velaro. Now, i am a Urology Resident in Universitas Indonesia taking Specialist in General Urology.
+
+I have a huge interest in Urology, Medicine, Pharmacotechnology, and Medical Research.
 <!--
 **adrianjoshua-ui/adrianjoshua-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
